@@ -1,0 +1,10 @@
+Field,Availability,Treatment
+timestamp,Available before scoring,Timestamp only; not treated as a sensor measurement
+"TP2, TP3, H1, DV_pressure, Reservoirs",Available,Sensor/pressure signals
+"Oil_temperature, Motor_current",Available,Temperature/current signals
+"COMP, DV_eletric, Towers, MPG, LPS, Pressure_switch, Oil_level",Available,Operating/control state signals
+Caudal_impulses,Available,Airflow pulse counter
+machine_id,Not supplied,Do not fabricate machine identifiers
+operating_hours,Not supplied,Do not infer cumulative operating hours
+maintenance_event / reset timestamp,Not supplied,Cannot validate maintenance-reset boundary
+fault_date / row-level fault label,Not supplied,Only four documented event windows are available

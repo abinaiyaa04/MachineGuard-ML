@@ -1,0 +1,5 @@
+Event,Start,End,Reported severity
+Air leak 1,2020-04-18 00:00:00,2020-04-18 23:59:00,High stress
+Air leak 2,2020-05-29 23:30:00,2020-05-30 06:00:00,High stress
+Air leak 3,2020-06-05 10:00:00,2020-06-07 14:30:00,High stress
+Air leak 4,2020-07-15 14:30:00,2020-07-15 19:00:00,High stress
